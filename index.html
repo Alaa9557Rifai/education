@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alaa Al Rifai — Economics Educator & Academic Competition Mentor</title>
+  <meta name="description" content="Trilingual academic portfolio of Alaa Al Rifai — Secondary & A-Level Economics Educator, Essay Competition Coach (John Locke & CTB), and Academic Mentor." />
+  <style>
+    :root {
+      --navy: #13294B;
+      --navy-deep: #0C1C36;
+      --navy-soft: #1E3D6B;
+      --gold: #A67C37;
+      --gold-light: #EFE6D5;
+      --ivory: #FAF9F6;
+      --surface: #FFFFFF;
+      --ink: #1F242B;
+      --muted: #5A6472;
+      --border: #E3E7EE;
+      --shadow-sm: 0 2px 10px rgba(19, 41, 75, 0.05);
+      --shadow-md: 0 10px 28px rgba(19, 41, 75, 0.08);
+      --radius: 14px;
+      --font-serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-ar: "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background: var(--ivory);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    html[dir="rtl"] body { font-family: var(--font-ar); }
+    html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 { font-family: var(--font-ar); }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Top Nav */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 249, 246, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding: 8px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+      border: 1.5px solid var(--gold);
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--navy); }
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: #ECEFF4;
+      padding: 3px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--navy);
+      color: #fff;
+      box-shadow: 0 2px 6px rgba(19, 41, 75, 0.2);
+    }
+    .btn-print {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--navy);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: all 0.18s ease;
+    }
+    .btn-print:hover {
+      border-color: var(--navy);
+      background: var(--navy);
+      color: #fff;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 46px 0 38px;
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--ivory) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #EEF2F8;
+      color: var(--navy);
+      border: 1px solid #DCE4F0;
+    }
+    .pill-gold {
+      background: var(--gold-light);
+      color: #7A581F;
+      border-color: #E2D1B3;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(30px, 4vw, 44px);
+      color: var(--navy);
+      line-height: 1.15;
+      margin-bottom: 10px;
+      letter-spacing: -0.3px;
+    }
+    .hero-subtitle {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+    .hero-desc {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 24px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--navy);
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--navy);
+      transition: all 0.18s ease;
+    }
+    .btn-primary:hover {
+      background: var(--navy-soft);
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #fff;
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 15px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: all 0.18s ease;
+    }
+    .btn-secondary:hover {
+      border-color: var(--navy);
+      background: #F4F7FC;
+    }
+
+    /* Portrait Card */
+    .portrait-wrap {
+      display: flex;
+      justify-content: center;
+    }
+    .portrait-card {
+      background: #fff;
+      padding: 14px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      max-width: 270px;
+      width: 100%;
+      text-align: center;
+    }
+    .portrait-frame {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--gold-light);
+      background: #fff;
+      aspect-ratio: 1 / 1;
+      margin-bottom: 12px;
+    }
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .portrait-meta {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .portrait-meta strong {
+      display: block;
+      color: var(--navy);
+      font-size: 13.5px;
+      margin-bottom: 2px;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 32px;
+    }
+    .kpi-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .kpi-card.gold-top { border-top-color: var(--gold); }
+    .kpi-num {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+    .kpi-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 4px;
+    }
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    section {
+      padding: 52px 0;
+    }
+    .section-alt {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(23px, 3vw, 30px);
+      color: var(--navy);
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+    .section-desc {
+      font-size: 14.5px;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 24px;
+    }
+
+    /* Dual-Track Tabs */
+    .track-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: #ECEFF4;
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 22px;
+    }
+    .track-tab {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 9px;
+      transition: all 0.18s ease;
+    }
+    .track-tab.active {
+      background: var(--navy);
+      color: #fff;
+      box-shadow: 0 3px 10px rgba(19, 41, 75, 0.18);
+    }
+    .track-panel {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .track-panel h3 {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .track-panel-intro {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 22px;
+      max-width: 780px;
+    }
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .pillar-item {
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      border-inline-start: 3.5px solid var(--gold);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .pillar-item h4 {
+      font-size: 14.5px;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .pillar-item p {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* Outcomes & Expertise */
+    .outcomes-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 34px;
+    }
+    .outcome-card {
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+    }
+    .outcome-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .outcome-stat {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .outcome-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .sub-heading {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .exp-domain {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .exp-domain h4 {
+      font-size: 14px;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .exp-domain p {
+      font-size: 12.8px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* Timeline & Filter */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      transition: all 0.16s ease;
+    }
+    .filter-btn.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+    }
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+    .job-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--navy);
+      border-radius: 12px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .job-card.biz { border-inline-start-color: var(--gold); }
+    .job-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .job-org {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .job-period {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #7A581F;
+      background: var(--gold-light);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .job-role {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .job-loc {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .job-summary {
+      font-size: 13.5px;
+      font-style: italic;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .job-bullets {
+      padding-inline-start: 18px;
+      font-size: 13.8px;
+      color: var(--ink);
+    }
+    .job-bullets li {
+      margin-bottom: 6px;
+    }
+
+    /* Credentials Grid */
+    .cred-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .cred-card {
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 24px;
+    }
+    .cred-card h3 {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+    .edu-item {
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .edu-item:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+    .edu-deg {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--navy);
+    }
+    .edu-school {
+      font-size: 13.5px;
+      color: var(--ink);
+      margin-top: 2px;
+    }
+    .edu-time {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .lang-cards {
+      display: grid;
+      gap: 10px;
+    }
+    .lang-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      text-align: start;
+      width: 100%;
+      transition: all 0.16s ease;
+    }
+    .lang-card:hover, .lang-card.active-lang {
+      border-color: var(--navy);
+      background: #F3F6FB;
+    }
+    .lang-name {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--navy);
+    }
+    .lang-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .lang-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--navy);
+      background: #E8EEF7;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .skills-wrap {
+      margin-top: 20px;
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+    .skills-wrap h3 {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .skill-tag {
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+    }
+
+    /* Footer CTA */
+    .footer-cta {
+      background: var(--navy);
+      color: #fff;
+      padding: 44px 0 34px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .footer-cta h2 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .footer-cta p {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.78);
+      max-width: 600px;
+    }
+    .footer-contacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-light {
+      background: #fff;
+      color: var(--navy);
+      border: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 10px;
+    }
+    .btn-outline-light {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 15px;
+      border-radius: 10px;
+    }
+    .footer-bottom {
+      padding-top: 18px;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.65);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy-deep);
+      color: #fff;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 300;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hero-grid { grid-template-columns: 1fr; text-align: start; }
+      .portrait-wrap { order: -1; justify-content: flex-start; }
+      .portrait-card { max-width: 210px; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .pillar-grid, .outcomes-grid, .cred-grid { grid-template-columns: 1fr; }
+      .expertise-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 540px) {
+      .kpi-grid, .expertise-grid { grid-template-columns: 1fr; }
+      .hero { padding: 28px 0 26px; }
+      section { padding: 36px 0; }
+    }
+
+    /* Print Styles */
+    @media print {
+      .navbar, .btn-print, .hero-actions, .filter-bar, .footer-contacts, .toast { display: none !important; }
+      body { background: #fff; }
+      .hero, section, .section-alt { padding: 18px 0; border: none; }
+      .track-panel, .job-card, .outcome-card, .kpi-card, .cred-card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#overview" class="brand">
+        <div class="brand-mark">AR</div>
+        <div>
+          <div class="brand-title">Alaa Al Rifai</div>
+          <div class="brand-sub" id="navBrandSub"></div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview" id="navOverview"></a>
+        <a href="#pillars" id="navPillars"></a>
+        <a href="#outcomes" id="navOutcomes"></a>
+        <a href="#experience" id="navExperience"></a>
+        <a href="#credentials" id="navCredentials"></a>
+      </nav>
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="ar">العربية</button>
+        </div>
+        <button class="btn-print" id="btnPrint" onclick="window.print()"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="overview" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-badges">
+              <span class="pill" id="badgeLoc"></span>
+              <span class="pill pill-gold" id="badgeRole"></span>
+            </div>
+            <h1 id="heroName"></h1>
+            <div class="hero-subtitle" id="heroSubtitle"></div>
+            <p class="hero-desc" id="heroDesc"></p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="mailto:alaa-alrefaie@hotmail.com" id="btnEmail"></a>
+              <button class="btn-secondary" id="btnCopyEmail" onclick="copyText('alaa-alrefaie@hotmail.com')"></button>
+              <button class="btn-secondary" id="btnCopyPhone" onclick="copyText('+86 182 1030 1565')"></button>
+            </div>
+          </div>
+          <div class="portrait-wrap">
+            <div class="portrait-card">
+              <div class="portrait-frame">
+                <img src="data:image/jpeg;base64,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" alt="Alaa Al Rifai" />
+              </div>
+              <div class="portrait-meta">
+                <strong>M.Econ · USTB</strong>
+                alaa-alrefaie@hotmail.com<br/>
+                +86 182 1030 1565
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-num" id="kpi1Num"></div>
+            <div class="kpi-label" id="kpi1Label"></div>
+            <div class="kpi-sub" id="kpi1Sub"></div>
+          </div>
+          <div class="kpi-card gold-top">
+            <div class="kpi-num" id="kpi2Num"></div>
+            <div class="kpi-label" id="kpi2Label"></div>
+            <div class="kpi-sub" id="kpi2Sub"></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-num" id="kpi3Num"></div>
+            <div class="kpi-label" id="kpi3Label"></div>
+            <div class="kpi-sub" id="kpi3Sub"></div>
+          </div>
+          <div class="kpi-card gold-top">
+            <div class="kpi-num" id="kpi4Num"></div>
+            <div class="kpi-label" id="kpi4Label"></div>
+            <div class="kpi-sub" id="kpi4Sub"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pillars">
+      <div class="container">
+        <div class="eyebrow" id="secPillarsEyebrow"></div>
+        <h2 class="section-title" id="secPillarsTitle"></h2>
+        <p class="section-desc" id="secPillarsDesc"></p>
+
+        <div class="track-tabs" role="tablist">
+          <button class="track-tab active" data-track="school" id="tabSchool"></button>
+          <button class="track-tab" data-track="coach" id="tabCoach"></button>
+        </div>
+
+        <div class="track-panel" id="trackPanel"></div>
+      </div>
+    </section>
+
+    <section id="outcomes" class="section-alt">
+      <div class="container">
+        <div class="eyebrow" id="secOutcomesEyebrow"></div>
+        <h2 class="section-title" id="secOutcomesTitle"></h2>
+        <div class="outcomes-grid" id="outcomesGrid"></div>
+
+        <h3 class="sub-heading" id="expertiseTitle"></h3>
+        <div class="expertise-grid" id="expertiseGrid"></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="eyebrow" id="secExpEyebrow"></div>
+        <h2 class="section-title" id="secExpTitle"></h2>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all" id="filterAll"></button>
+          <button class="filter-btn" data-filter="edu" id="filterEdu"></button>
+          <button class="filter-btn" data-filter="biz" id="filterBiz"></button>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <section id="credentials" class="section-alt">
+      <div class="container">
+        <div class="eyebrow" id="secCredEyebrow"></div>
+        <h2 class="section-title" id="secCredTitle"></h2>
+        <div class="cred-grid">
+          <div class="cred-card">
+            <h3 id="eduHeading"></h3>
+            <div id="eduList"></div>
+          </div>
+          <div class="cred-card">
+            <h3 id="langHeading"></h3>
+            <div class="lang-cards" id="langList"></div>
+          </div>
+        </div>
+        <div class="skills-wrap">
+          <h3 id="skillsHeading"></h3>
+          <div class="skill-tags" id="skillsList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-cta">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h2 id="footerCtaTitle"></h2>
+          <p id="footerCtaDesc"></p>
+        </div>
+        <div class="footer-contacts">
+          <a class="btn-light" href="mailto:alaa-alrefaie@hotmail.com">alaa-alrefaie@hotmail.com</a>
+          <button class="btn-outline-light" onclick="copyText('+86 182 1030 1565')">+86 182 1030 1565</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span id="footerNote"></span>
+        <span>Beijing &amp; Shenzhen, China</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const DATA = {"en": {"dir": "ltr", "lang": "en", "pageTitle": "Alaa Al Rifai — Economics Educator & Academic Competition Mentor", "navBrandSub": "Economics Education & Mentoring", "navOverview": "Overview", "navPillars": "Teaching & Coaching", "navOutcomes": "Track Record", "navExperience": "Experience", "navCredentials": "Education & Skills", "btnPrint": "Print / PDF", "badgeLoc": "Beijing & Shenzhen, China", "badgeRole": "A-Level Economics · John Locke · CTB · Academic Research", "heroName": "Alaa Al Rifai", "heroSubtitle": "Economics Educator, Essay Competition Coach & Academic Mentor", "heroDesc": "Master of Economics in International Trade (USTB) with a foundation in Banking and Insurance. Guiding A-Level economics learners, international essay competition entrants, and university researchers to think rigorously, engage academic literature, and build evidence-based arguments.", "btnEmail": "Email Alaa", "btnCopyEmail": "Copy Email", "btnCopyPhone": "Copy Phone", "copied": "Copied!", "kpi1Num": "8 / 8", "kpi1Label": "John Locke 2024", "kpi1Sub": "100% Shortlisted", "kpi2Num": "6 / 9", "kpi2Label": "John Locke 2025", "kpi2Sub": "Award Recipients", "kpi3Num": "National", "kpi3Label": "CTB 2025 Stage", "kpi3Sub": "Behavioural Econ & Int'l Business", "kpi4Num": "14+", "kpi4Label": "UG & Master's Mentored", "kpi4Sub": "Incl. 2026 PKU Guanghua Ph.D.", "secPillarsEyebrow": "DUAL-TRACK PEDAGOGY", "secPillarsTitle": "Teaching & Mentoring Focus", "secPillarsDesc": "Structured to serve both international school classrooms and competitive academic enrichment programmes.", "tabSchool": "Secondary & A-Level Economics Teaching", "tabCoach": "Essay Competitions & Academic Advising", "schoolTitle": "Secondary & A-Level Economics Instruction", "schoolIntro": "Combining formal economics training with real-world international trade experience to help secondary students master economic theory, analytical writing, and quantitative reasoning.", "schoolPoints": [{"h": "A-Level Economics & Business Mastery", "p": "Deliver structured instruction in microeconomics, macroeconomics, international trade, and business studies, connecting core models to real-world policy and market cases."}, {"h": "Small-Class & 1-to-1 Differentiation", "p": "Lead one-to-one tutoring and small classes of 3–4 students, adapting pace, scaffolding, and feedback to individual academic goals."}, {"h": "Academic Writing & Evidence Use", "p": "Train students to read academic literature critically, formulate clear research questions, and support evaluative essays with structured evidence."}, {"h": "Student & Parent Partnership", "p": "Maintain clear, ongoing communication with students and families on learning progress, exam timelines, and long-term study plans."}], "coachTitle": "Essay Competitions, Research & Admissions Mentoring", "coachIntro": "Guiding ambitious high school, undergraduate, and graduate candidates through flagship international essay competitions, interdisciplinary research projects, and selective doctoral/postgraduate applications.", "coachPoints": [{"h": "John Locke Essay Competition Coaching", "p": "Guide prompt selection, academic literature reading, thesis sharpening, and multi-draft argument refinement — achieving 8/8 shortlisted (2024) and 6/9 awarded (2025)."}, {"h": "China Thinks Big (CTB) Research", "p": "Mentor interdisciplinary student teams in behavioural economics and international business, uniting economic and psychological perspectives through to the national selection stage."}, {"h": "University Thesis & Methodology Support", "p": "Guided 14 undergraduate and master's students on literature reviews, research design, methodology, and cross-disciplinary academic development."}, {"h": "Postgraduate & Ph.D. Advising", "p": "Support overseas study, Project 985/211 postgraduate pathways, and doctoral applications (including Tsinghua & PKU) across personal statements, research proposals, and interviews."}], "secOutcomesEyebrow": "VERIFIED IMPACT", "secOutcomesTitle": "Student Outcomes & Subject Expertise", "outcomes": [{"tag": "2024 · JOHN LOCKE", "stat": "8 of 8 Shortlisted", "desc": "All 8 coached students achieved shortlist recognition in the 2024 John Locke Essay Competition."}, {"tag": "2025 · JOHN LOCKE", "stat": "6 of 9 Awarded", "desc": "Supported 9 entrants in the 2025 cycle, with 6 earning official competition awards."}, {"tag": "2025 · CHINA THINKS BIG", "stat": "National-Level Stage", "desc": "Mentored a student research team in behavioural economics & international business to the national selection stage."}, {"tag": "2026 · DOCTORAL ADMISSION", "stat": "PKU Guanghua Ph.D.", "desc": "Supported an economics candidate in securing admission to Peking University's Guanghua School of Management Ph.D. programme."}], "expertiseTitle": "Core Economics Subject Domains", "expertise": [{"title": "Micro & Macroeconomics", "desc": "Market structures, price mechanisms, fiscal and monetary policy, and A-Level analytical frameworks."}, {"title": "International Trade & Policy", "desc": "Trade theory, cross-border commercial dynamics, global supply linkages, and economic policy analysis."}, {"title": "Banking & Financial Markets", "desc": "Financial institutions, credit, risk fundamentals, and economic decision-making grounded in banking & insurance training."}, {"title": "Behavioural Econ & Int'l Business", "desc": "Decision-making, motivation, cognitive psychology, and cross-cultural organisational behaviour."}], "secExpEyebrow": "ACADEMIC & INDUSTRY TRAJECTORY", "secExpTitle": "Teaching, Research & Commercial Experience", "filterAll": "All Experience", "filterEdu": "Teaching & Research", "filterBiz": "International Trade & Training", "experiences": [{"cat": "edu", "org": "Tassel Education Consulting", "role": "A-Level & Competition Tutor / Academic Program Coordinator", "period": "Sept 2019 – Present", "loc": "Beijing & Shenzhen, China (Initially remote)", "summary": "Private education consultancy offering subject tutoring, literature and research-methods guidance, and overseas and postgraduate admissions support.", "bullets": ["Lead 1-to-1 tutoring and small groups (3–4 students) for A-Level economics/business, John Locke essay preparation, and research-based writing.", "Mentor CTB interdisciplinary research in behavioural economics and international business, bridging economics and psychology.", "Guide 14 undergraduate and master's students across literature reviews, research design, thesis writing, and cross-disciplinary application planning.", "Advise postgraduate and doctoral applicants (including Tsinghua, Peking University, and 985/211 pathways) on research alignment, statements, and interviews."]}, {"cat": "edu", "org": "Collaborative Research & Practice Projects", "role": "Research Participant / Project Collaborator", "period": "2019 – Present", "loc": "Beijing, China", "summary": "Interdisciplinary research collaboration with scholars affiliated with Peking University and Beijing Normal University.", "bullets": ["Collaborate on projects spanning behavioural economics, cognitive psychology, leadership, employee training, and workplace well-being.", "Contribute practical insights on decision-making, motivation, and organisational behaviour informed by student advising and cross-cultural management."]}, {"cat": "biz", "org": "FOİ İstanbul Dış Ticaret", "role": "Administrative Manager (Jun 2022 – Aug 2023) · Sales Manager (Jan 2021 – Jun 2022)", "period": "Jan 2021 – Aug 2023", "loc": "Istanbul, Türkiye", "summary": "Cross-border trading company — bringing real-world market analysis, pricing strategy, and structured training into economics instruction.", "bullets": ["Managed administrative workflows connecting finance, staffing, and operations while designing and delivering staff training in product knowledge and communication.", "Led and mentored a sales team; analysed customer needs, competitor activity, and sales data to guide pricing and commercial planning."]}, {"cat": "biz", "org": "Mahrous Institute for Trading", "role": "Logistics Assistant", "period": "Jul 2016 – Aug 2018", "loc": "Damascus, Syria", "summary": "International trade operations and commercial documentation.", "bullets": ["Supported supplier research, shipment coordination, and cross-border delivery tracking while maintaining commercial and financial documentation."]}], "secCredEyebrow": "QUALIFICATIONS", "secCredTitle": "Education, Languages & Analytical Skills", "eduHeading": "Academic Degrees", "eduItems": [{"deg": "Master of Economics in International Trade", "school": "University of Science and Technology Beijing (USTB), China", "time": "Sept 2019 – July 2020 & Sept 2023 – July 2025"}, {"deg": "Bachelor of Economics in Banking and Insurance", "school": "Damascus University, Syria", "time": "Sept 2012 – July 2016"}], "langHeading": "Trilingual Communication (Click to Switch Site Language)", "langItems": [{"code": "en", "name": "English", "level": "Full Professional Proficiency", "note": "Instruction, academic writing, & competition coaching"}, {"code": "ar", "name": "Arabic", "level": "Native", "note": "Native fluency & cross-cultural communication"}, {"code": "zh", "name": "Mandarin Chinese", "level": "Intermediate", "note": "Daily communication with students, parents & Chinese institutions"}], "skillsHeading": "Analytical & Project Skills", "skillsList": ["Excel for Data Analysis", "Financial Modelling & Forecasting", "Academic Research Design", "Literature Review & Argument Coaching", "Project Planning & Progress Tracking", "90 Hours of PMP Training"], "footerCtaTitle": "Open to Secondary Economics Teaching & Academic Mentoring Roles", "footerCtaDesc": "Available for international schools, A-Level programmes, essay competition coaching, and interdisciplinary student research mentorship in Beijing, Shenzhen, or remote settings.", "footerNote": "Alaa Al Rifai · Economics Educator & Academic Mentor"}, "zh": {"dir": "ltr", "lang": "zh-CN", "pageTitle": "Alaa Al Rifai — 经济学教师与国际学术竞赛导师", "navBrandSub": "经济学教学与学术辅导", "navOverview": "个人概览", "navPillars": "教学与竞赛", "navOutcomes": "教学成果", "navExperience": "履历与科研", "navCredentials": "学历与技能", "btnPrint": "打印 / 存PDF", "badgeLoc": "中国 · 北京 / 深圳", "badgeRole": "A-Level 经济 · John Locke 写作竞赛 · CTB 科研 · 学术规划", "heroName": "Alaa Al Rifai", "heroSubtitle": "经济学教师 · 国际论文竞赛教练 · 跨学科学术导师", "heroDesc": "北京科技大学国际贸易经济学硕士，本科主修银行与保险。深耕 A-Level 经济学/商科教学、John Locke 论文竞赛辅导及 CTB 跨学科科研指导，擅长带领学生提炼研究问题、精读学术文献并构建严谨的循证论证。", "btnEmail": "发送邮件", "btnCopyEmail": "复制邮箱", "btnCopyPhone": "复制电话", "copied": "已复制", "kpi1Num": "8 / 8", "kpi1Label": "2024 John Locke", "kpi1Sub": "100% 全部入围", "kpi2Num": "6 / 9", "kpi2Label": "2025 John Locke", "kpi2Sub": "9人指导 · 6人获奖", "kpi3Num": "全国赛", "kpi3Label": "2025 CTB 竞赛", "kpi3Sub": "行为经济与国际商科团队", "kpi4Num": "14+", "kpi4Label": "本硕学术发展指导", "kpi4Sub": "含 2026 北大光华博士录取", "secPillarsEyebrow": "双轨教学能力", "secPillarsTitle": "学科教学与竞赛科研双核心", "secPillarsDesc": "兼具国际学校规范学科教学能力与高水准学术竞赛/科研辅导经验，点击切换查看详情。", "tabSchool": "国际学校与 A-Level 经济学教学", "tabCoach": "国际论文竞赛与科研升学指导", "schoolTitle": "中学与 A-Level 经济学学科教学", "schoolIntro": "将扎实的经济学专业训练与跨国贸易一线经验融入课堂，帮助中学阶段学生建立清晰的经济概念框架、英文学术表达与案例分析能力。", "schoolPoints": [{"h": "A-Level 经济与商科系统教学", "p": "清晰讲授微观、宏观经济学与国际贸易核心理论，将真实商业与政策案例融入应试与分析题训练。"}, {"h": "一对一与 3–4 人小班分层教学", "p": "熟悉一对一及 3–4 人小班互动教学，根据学生基础定制学习节奏、阅读材料与反馈机制。"}, {"h": "学术写作与循证逻辑训练", "p": "引导学生阅读英文学术文献、提炼研究问题与研究设计，全面提升英文分析性写作与论证严谨度。"}, {"h": "家校沟通与个性化学习规划", "p": "定期与学生及家长同步学业目标、阶段进展、备考时间线与个人成长计划。"}], "coachTitle": "国际论文竞赛、跨学科科研与硕博指导", "coachIntro": "专注于高含金量英文论文竞赛、跨学科学生科研项目及高阶学术规划，助力中学与本硕学生在评审与申请中脱颖而出。", "coachPoints": [{"h": "John Locke 论文竞赛全流程辅导", "p": "覆盖选题定位、文献研读、核心论点打磨与多轮精修——2024 届指导 8 人全员入围，2025 届指导 9 人中 6 人获奖。"}, {"h": "CTB 跨学科课题研究指导", "p": "融合行为经济学与心理学视角指导国际商科/行为经济课题，2025 年带领学生团队晋级全国站选拔阶段。"}, {"h": "本硕学术论文与方法论辅导", "p": "累计支持 14 名本科及硕士生完成文献综述、研究设计、学位论文写作及跨学科学术规划。"}, {"h": "硕博申请与学术面试辅导", "p": "提供海外升学、清北申博及 985/211 保研路径咨询（研究兴趣定位、文书材料与面试演练），2026 年助力经济学学生斩获北大光华管理学院博士录取。"}], "secOutcomesEyebrow": "实绩验证", "secOutcomesTitle": "代表性教学成果与经济学专长", "outcomes": [{"tag": "2024 · JOHN LOCKE", "stat": "8 / 8 全员入围", "desc": "2024 年 John Locke 论文竞赛指导 8 名学生，全部成功获得 Shortlist 入围资格。"}, {"tag": "2025 · JOHN LOCKE", "stat": "9 人指导 · 6 人获奖", "desc": "2025 年 John Locke 论文竞赛指导 9 名学生，其中 6 人斩获官方奖项。"}, {"tag": "2025 · CTB 创新大挑战", "stat": "晋级全国选拔阶段", "desc": "指导行为经济学与国际商科方向学生团队，顺利进入 2025 年 CTB 全国级选拔。"}, {"tag": "2026 · 博士录取成果", "stat": "北京大学光华博士", "desc": "2026 年指导一名经济学背景学生成功获得北京大学光华管理学院博士项目录取。"}], "expertiseTitle": "核心经济学教学与研究领域", "expertise": [{"title": "微观与宏观经济学", "desc": "市场结构、价格机制、财政与货币政策，以及 A-Level 经济学核心分析模型。"}, {"title": "国际贸易与经济政策", "desc": "国际贸易理论、跨境商业格局、贸易政策与全球市场案例分析。"}, {"title": "银行与金融市场", "desc": "依托银行与保险本科背景，深入浅出解析金融体系、风险管理与资本市场。"}, {"title": "行为经济学与国际商科", "desc": "结合心理学视角探讨决策机制、动机、领导力与跨文化组织行为。"}], "secExpEyebrow": "教育与行业轨迹", "secExpTitle": "教学、科研合作与商业实务经历", "filterAll": "全部经历", "filterEdu": "教学与科研", "filterBiz": "国际贸易与培训", "experiences": [{"cat": "edu", "org": "Tassel Education Consulting", "role": "A-Level 与竞赛导师 / 学术项目协调员", "period": "2019年9月 – 至今", "loc": "中国 · 北京 / 深圳（早期远程）", "summary": "提供国际学科辅导、文献与研究方法指导，以及海外留学与海内外硕博升学支持的教育咨询机构。", "bullets": ["负责一对一及 3–4 人小班教学，涵盖 A-Level 经济/商科辅导、John Locke 论文竞赛及研究型写作项目。", "融合经济学与心理学视角，指导 CTB 行为经济学与国际商科研究课题，打磨文献阅读、研究问题与论证结构。", "累计指导 14 名本科及硕士生推进文献综述、研究设计、论文写作与跨学科学术发展项目。", "为海外升学、清华/北大等顶尖高校申博及 985/211 推免提供研究方向梳理、文书打磨与面试辅导。"]}, {"cat": "edu", "org": "高校学术科研与实践合作项目", "role": "研究参与者 / 项目合作者", "period": "2019年 – 至今", "loc": "中国 · 北京", "summary": "与北京大学、北京师范大学相关学者开展跨学科科研与实践合作。", "bullets": ["围绕行为经济学、认知心理学、领导力、员工培训与职场幸福感等议题参与研究合作。", "结合自身学术指导与跨文化管理经验，就决策、激励与组织行为议题贡献理论联系实际的研讨视角。"]}, {"cat": "biz", "org": "FOİ İstanbul Dış Ticaret", "role": "行政经理（2022.06–2023.08）· 销售经理（2021.01–2022.06）", "period": "2021年1月 – 2023年8月", "loc": "土耳其 · 伊斯坦布尔", "summary": "跨境贸易企业管理与培训实战——为经济学与商科课堂提供一手商业与定价案例。", "bullets": ["统筹跨境贸易公司行政流程与财务、人力及运营衔接，并策划讲授产品知识与商务沟通员工培训。", "带领并辅导销售团队，基于客户需求、竞品动态与销售数据分析制定定价策略与销售计划。"]}, {"cat": "biz", "org": "Mahrous Institute for Trading", "role": "国际物流助理", "period": "2016年7月 – 2018年8月", "loc": "叙利亚 · 大马士革", "summary": "跨境贸易实务、供应商寻源与进出口商业单证管理。", "bullets": ["负责供应商调研、跨境发运协调及国际物流追踪，规范维护商业发票及进出口财务与行政单证。"]}], "secCredEyebrow": "学术背景与能力", "secCredTitle": "教育背景、三语优势与分析技能", "eduHeading": "学历背景", "eduItems": [{"deg": "国际贸易学 经济学硕士", "school": "北京科技大学（USTB），中国北京", "time": "2019年9月 – 2020年7月 & 2023年9月 – 2025年7月"}, {"deg": "银行与保险学 经济学学士", "school": "大马士革大学，叙利亚大马士革", "time": "2012年9月 – 2016年7月"}], "langHeading": "三语教学与沟通能力（点击卡片可切换页面语言）", "langItems": [{"code": "en", "name": "英语 English", "level": "全专业流利", "note": "全英文授课、学术论文精修与国际竞赛指导"}, {"code": "ar", "name": "阿拉伯语 العربية", "level": "母语", "note": "母语级表达与跨文化学术交流"}, {"code": "zh", "name": "中文 普通话", "level": "中级沟通", "note": "顺畅对接国内学校、家长及学术合作方"}], "skillsHeading": "数据分析与项目管理技能", "skillsList": ["Excel 数据分析", "财务建模与预测", "学术研究设计与方法指导", "英文文献研读与论证写作", "项目规划与学习进度管理", "90 小时 PMP 项目管理培训"], "footerCtaTitle": "欢迎联系国际学校经济学教职与学术竞赛导师合作", "footerCtaDesc": "常驻北京与深圳，支持线下及线上合作，欢迎国际学校、A-Level 课程中心及学术竞赛/科研辅导团队随时沟通。", "footerNote": "Alaa Al Rifai · 经济学教师与学术竞赛导师"}, "ar": {"dir": "rtl", "lang": "ar", "pageTitle": "علاء الرفاعي — مدرس اقتصاد وموجه مسابقات وأبحاث أكاديمية", "navBrandSub": "تدريس الاقتصاد والإرشاد الأكاديمي", "navOverview": "نبذة عامة", "navPillars": "التدريس والتوجيه", "navOutcomes": "النتائج والإنجازات", "navExperience": "الخبرات والأبحاث", "navCredentials": "التعليم والمهارات", "btnPrint": "طباعة / PDF", "badgeLoc": "بكين وشنتشن، الصين", "badgeRole": "اقتصاد A-Level · مسابقة John Locke · أبحاث CTB · إرشاد أكاديمي", "heroName": "علاء الرفاعي (Alaa Al Rifai)", "heroSubtitle": "مدرس اقتصاد، مدرب مسابقات المقالات الأكاديمية، وموجه أبحاث طلابية", "heroDesc": "حاصل على ماجستير الاقتصاد في التجارة الدولية (جامعة بكين للعلوم والتكنولوجيا) وبكالوريوس الاقتصاد في المصارف والتأمين. متخصص في تدريس اقتصاد A-Level وتوجيه طلاب مسابقات John Locke وأبحاث CTB في الاقتصاد السلوكي والأعمال الدولية، مع التركيز على صياغة الأسئلة البحثية وبناء الحجج القائمة على الأدلة.", "btnEmail": "راسلني عبر البريد", "btnCopyEmail": "نسخ البريد", "btnCopyPhone": "نسخ الهاتف", "copied": "تم النسخ!", "kpi1Num": "8 / 8", "kpi1Label": "John Locke 2024", "kpi1Sub": "ترشّح جميع الطلاب (100%)", "kpi2Num": "6 / 9", "kpi2Label": "John Locke 2025", "kpi2Sub": "6 فائزين من أصل 9 طلاب", "kpi3Num": "الوطني", "kpi3Label": "مسابقة CTB 2025", "kpi3Sub": "تأهل فريق بحثي للمرحلة الوطنية", "kpi4Num": "+14", "kpi4Label": "إرشاد جامعي وماجستير", "kpi4Sub": "بما يشمل قبول دكتوراه بجامعة بكين 2026", "secPillarsEyebrow": "مساران متكاملان", "secPillarsTitle": "محاور التدريس والإرشاد الأكاديمي", "secPillarsDesc": "خبرة مزدوجة تجمع بين التدريس المدرسي الدولي المنهجي وتدريب المسابقات والأبحاث الأكاديمية التنافسية.", "tabSchool": "تدريس الاقتصاد للمرحلة الثانوية و A-Level", "tabCoach": "المسابقات الأكاديمية والإرشاد البحثي", "schoolTitle": "تدريس الاقتصاد للمرحلة الثانوية وبرامج A-Level", "schoolIntro": "الجمع بين التكوين الاقتصادي الأكاديمي والخبرة العملية في التجارة الدولية لتمكين الطلاب من إتقان النظريات الاقتصادية والكتابة التحليلية.", "schoolPoints": [{"h": "تدريس الاقتصاد والأعمال (A-Level)", "p": "شرح منهجي لمفاهيم الاقتصاد الجزئي والكلي والتجارة الدولية، مع ربط النماذج النظرية بتطبيقات اقتصادية وتجارية واقعية."}, {"h": "تدريس فردي ومجموعات صغيرة (3–4 طلاب)", "p": "قيادة جلسات فردية وفصول صغيرة مع تكييف الشرح والتقييم وفق احتياجات كل طالب وأهدافه الأكاديمية."}, {"h": "الكتابة التحليلية وتوظيف الأدلة", "p": "تدريب الطلاب على قراءة الأدبيات الأكاديمية، وتصميم الأسئلة البحثية، ودعم المقالات بحجج منطقية موثقة."}, {"h": "التواصل المستمر مع الطلاب وأولياء الأمور", "p": "مناقشة الأهداف الأكاديمية وتقدم التعلم وخطط التطوير الفردية بانتظام مع الطلاب والأسر."}], "coachTitle": "تدريب المسابقات، الأبحاث متعددة التخصصات، والقبول الأكاديمي", "coachIntro": "إعداد الطلاب الطموحين في المرحلة الثانوية والجامعية للمسابقات العالمية المرموقة، والمشاريع البحثية، والتقديم لبرامج الدراسات العليا والدكتوراه.", "coachPoints": [{"h": "تدريب مسابقة John Locke للمقالات", "p": "الإشراف على اختيار الموضوعات، ومراجعة الأدبيات، وتطوير البنية الجدلية — بنسبة ترشّح 8/8 في 2024 وفوز 6 من 9 طلاب في 2025."}, {"h": "توجيه أبحاث China Thinks Big (CTB)", "p": "الإشراف على أبحاث الاقتصاد السلوكي والأعمال الدولية بدمج المنظور الاقتصادي والنفسي حتى المرحلة الوطنية."}, {"h": "الإشراف على أبحاث البكالوريوس والماجستير", "p": "دعم 14 طالباً في مراجعة الأدبيات، وتصميم البحث، والمنهجية، والتخطيط الأكاديمي متعدد التخصصات."}, {"h": "إرشاد الدراسات العليا والدكتوراه", "p": "تقديم المشورة لطلبات الدراسة بالخارج والدكتوراه (خصوصاً تسينغهوا وجامعة بكين)، شملت قبول طالب اقتصاد ببرنامج الدكتوراه في كلية غوانغهوا للإدارة بجامعة بكين عام 2026."}], "secOutcomesEyebrow": "نتائج موثّقة", "secOutcomesTitle": "إنجازات الطلاب ومجالات التخصص الاقتصادي", "outcomes": [{"tag": "2024 · JOHN LOCKE", "stat": "ترشّح 8 من 8 طلاب", "desc": "حقق جميع الطلاب الثمانية الذين تم تدريبهم التأهل للقائمة المختصرة في دورة 2024."}, {"tag": "2025 · JOHN LOCKE", "stat": "فوز 6 من 9 طلاب", "desc": "دعم 9 مشاركين في دورة 2025، وحصول 6 منهم على جوائز المسابقة."}, {"tag": "2025 · CHINA THINKS BIG", "stat": "المرحلة الوطنية", "desc": "قيادة فريق طلابي في الاقتصاد السلوكي والأعمال الدولية للوصول إلى مرحلة الاختيار الوطنية."}, {"tag": "2026 · قبول دكتوراه", "stat": "دكتوراه جامعة بكين (غوانغهوا)", "desc": "دعم طالب اقتصاد في الحصول على قبول لبرنامج الدكتوراه بكلية غوانغهوا للإدارة في جامعة بكين."}], "expertiseTitle": "مجالات التخصص الاقتصادي", "expertise": [{"title": "الاقتصاد الجزئي والكلي", "desc": "هياكل السوق، آليات الأسعار، السياسات المالية والنقدية، وأطر التحليل في منهج A-Level."}, {"title": "التجارة الدولية والسياسة الاقتصادية", "desc": "نظريات التجارة الدولية، ديناميكيات الأسواق العابرة للحدود، وتحليل السياسات الاقتصادية."}, {"title": "المصارف والأسواق المالية", "desc": "المؤسسات المالية، المخاطر، وأسس التمويل استناداً إلى التخصص الجامعي في المصارف والتأمين."}, {"title": "الاقتصاد السلوكي والأعمال الدولية", "desc": "صنع القرار، التحفيز، علم النفس المعرفي، والسلوك التنظيمي متعدد الثقافات."}], "secExpEyebrow": "المسيرة الأكاديمية والمهنية", "secExpTitle": "خبرات التدريس، البحث العلمي، والتجارة الدولية", "filterAll": "جميع الخبرات", "filterEdu": "التدريس والبحث", "filterBiz": "التجارة الدولية والتدريب", "experiences": [{"cat": "edu", "org": "Tassel Education Consulting", "role": "مدرس A-Level ومسابقات / منسق برامج أكاديمية", "period": "سبتمبر 2019 – الحاضر", "loc": "بكين وشنتشن، الصين (بدأ عن بُعد)", "summary": "مؤسسة استشارات تعليمية تقدم التدريس التخصصي، وإرشاد الأدبيات ومناهج البحث، ودعم القبول الجامعي والدراسات العليا.", "bullets": ["قيادة الدروس الفردية والمجموعات الصغيرة (3–4 طلاب) لاقتصاد A-Level ومسابقات John Locke والكتابة البحثية.", "توجيه أبحاث CTB في الاقتصاد السلوكي والأعمال الدولية بالربط بين الاقتصاد وعلم النفس.", "دعم 14 طالباً في مرحلتي البكالوريوس والماجستير في تصميم الأبحاث وكتابة الأطروحات والتخطيط الأكاديمي.", "تقديم استشارات التقديم للدراسات العليا والدكتوراه (بما في ذلك جامعتي تسينغهوا وبكين) وخطابات الدافع والمقابلات."]}, {"cat": "edu", "org": "مشاريع بحثية وتطبيقية مشتركة", "role": "مشارك بحثي / متعاون في المشاريع", "period": "2019 – الحاضر", "loc": "بكين، الصين", "summary": "تعاون بحثي مع أكاديميين منتسبين إلى جامعة بكين وجامعة بكين للمعلمين.", "bullets": ["التعاون في مشاريع تتناول الاقتصاد السلوكي، وعلم النفس المعرفي، والقيادة، وتدريب الموظفين، ورفاهية بيئة العمل.", "المساهمة في النقاشات البحثية حول صنع القرار والتحفيز والسلوك التنظيمي استناداً إلى خبرة الإرشاد والإدارة متعددة الثقافات."]}, {"cat": "biz", "org": "FOİ İstanbul Dış Ticaret", "role": "مدير إداري (يونيو 2022 – أغسطس 2023) · مدير مبيعات (يناير 2021 – يونيو 2022)", "period": "يناير 2021 – أغسطس 2023", "loc": "إسطنبول، تركيا", "summary": "شركة تجارة عابرة للحدود — توظيف الخبرة العملية في تحليل السوق والتسعير والتدريب داخل الصف الدراسي.", "bullets": ["إدارة العمليات الإدارية والتنسيق بين المالية والتوظيف والعمليات، وتقديم تدريبات للموظفين لتعزيز المعرفة بالمنتجات والتواصل.", "قيادة وتوجيه فريق المبيعات، وتحليل احتياجات العملاء والمنافسين وبيانات المبيعات لدعم التسعير وتخطيط المبيعات."]}, {"cat": "biz", "org": "Mahrous Institute for Trading", "role": "مساعد لوجستي", "period": "يوليو 2016 – أغسطس 2018", "loc": "دمشق، سوريا", "summary": "العمليات التجارية العابرة للحدود وتوثيق المعاملات التجارية والمالية.", "bullets": ["دعم البحث عن الموردين وتنسيق الشحنات وتتبع التسليمات الدولية مع حفظ الوثائق التجارية والمالية."]}], "secCredEyebrow": "المؤهلات والمهارات", "secCredTitle": "التعليم، اللغات، والمهارات التحليلية", "eduHeading": "الدرجات العلمية", "eduItems": [{"deg": "ماجستير الاقتصاد في التجارة الدولية", "school": "جامعة بكين للعلوم والتكنولوجيا (USTB)، الصين", "time": "سبتمبر 2019 – يوليو 2020 وسبتمبر 2023 – يوليو 2025"}, {"deg": "بكالوريوس الاقتصاد في المصارف والتأمين", "school": "جامعة دمشق، سوريا", "time": "سبتمبر 2012 – يوليو 2016"}], "langHeading": "التواصل بثلاث لغات (انقر لتبديل لغة الموقع)", "langItems": [{"code": "en", "name": "الإنجليزية (English)", "level": "إتقان مهني كامل", "note": "التدريس، الكتابة الأكاديمية، وتدريب المسابقات"}, {"code": "ar", "name": "العربية", "level": "اللغة الأم", "note": "طلاقة كاملة وتواصل متعدد الثقافات"}, {"code": "zh", "name": "الصينية الماندرين", "level": "متوسط", "note": "تواصل عملي مع الطلاب وأولياء الأمور والمؤسسات في الصين"}], "skillsHeading": "المهارات التحليلية وإدارة المشاريع", "skillsList": ["تحليل البيانات باستخدام Excel", "النمذجة المالية والتنبؤ", "تصميم البحث الأكاديمي", "مراجعة الأدبيات وبناء الحجج", "تخطيط المشاريع ومتابعة التقدم", "90 ساعة تدريبية في إدارة المشاريع (PMP)"], "footerCtaTitle": "متاح لفرص تدريس الاقتصاد والإرشاد الأكاديمي", "footerCtaDesc": "متاح للمدارس الدولية، وبرامج A-Level، وتدريب المسابقات الأكاديمية، وإرشاد الأبحاث الطلابية في بكين وشنتشن أو عن بُعد.", "footerNote": "علاء الرفاعي · مدرس اقتصاد وموجه أكاديمي"}};
+    let currentLang = "en";
+    let currentTrack = "school";
+    let currentFilter = "all";
+
+    function el(id) { return document.getElementById(id); }
+
+    function renderTrack() {
+      const t = DATA[currentLang];
+      const isSchool = currentTrack === "school";
+      const title = isSchool ? t.schoolTitle : t.coachTitle;
+      const intro = isSchool ? t.schoolIntro : t.coachIntro;
+      const points = isSchool ? t.schoolPoints : t.coachPoints;
+
+      el("trackPanel").innerHTML = `
+        <h3>${title}</h3>
+        <p class="track-panel-intro">${intro}</p>
+        <div class="pillar-grid">
+          ${points.map(pt => `
+            <div class="pillar-item">
+              <h4>${pt.h}</h4>
+              <p>${pt.p}</p>
+            </div>
+          `).join("")}
+        </div>
+      `;
+    }
+
+    function renderTimeline() {
+      const t = DATA[currentLang];
+      const items = t.experiences.filter(x => currentFilter === "all" || x.cat === currentFilter);
+      el("timeline").innerHTML = items.map(item => `
+        <article class="job-card ${item.cat === 'biz' ? 'biz' : ''}">
+          <div class="job-top">
+            <div class="job-org">${item.org}</div>
+            <div class="job-period">${item.period}</div>
+          </div>
+          <div class="job-role">${item.role}</div>
+          <div class="job-loc">${item.loc}</div>
+          <div class="job-summary">${item.summary}</div>
+          <ul class="job-bullets">
+            ${item.bullets.map(b => `<li>${b}</li>`).join("")}
+          </ul>
+        </article>
+      `).join("");
+    }
+
+    function renderAll() {
+      const t = DATA[currentLang];
+      document.documentElement.lang = t.lang;
+      document.documentElement.dir = t.dir;
+      document.title = t.pageTitle;
+
+      const textIds = [
+        "navBrandSub","navOverview","navPillars","navOutcomes","navExperience","navCredentials","btnPrint",
+        "badgeLoc","badgeRole","heroName","heroSubtitle","heroDesc","btnEmail","btnCopyEmail","btnCopyPhone",
+        "kpi1Num","kpi1Label","kpi1Sub","kpi2Num","kpi2Label","kpi2Sub","kpi3Num","kpi3Label","kpi3Sub","kpi4Num","kpi4Label","kpi4Sub",
+        "secPillarsEyebrow","secPillarsTitle","secPillarsDesc","tabSchool","tabCoach",
+        "secOutcomesEyebrow","secOutcomesTitle","expertiseTitle",
+        "secExpEyebrow","secExpTitle","filterAll","filterEdu","filterBiz",
+        "secCredEyebrow","secCredTitle","eduHeading","langHeading","skillsHeading",
+        "footerCtaTitle","footerCtaDesc","footerNote"
+      ];
+      textIds.forEach(id => { if (el(id)) el(id).textContent = t[id]; });
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === currentLang);
+      });
+
+      renderTrack();
+
+      el("outcomesGrid").innerHTML = t.outcomes.map(o => `
+        <div class="outcome-card">
+          <div class="outcome-tag">${o.tag}</div>
+          <div class="outcome-stat">${o.stat}</div>
+          <div class="outcome-desc">${o.desc}</div>
+        </div>
+      `).join("");
+
+      el("expertiseGrid").innerHTML = t.expertise.map(e => `
+        <div class="exp-domain">
+          <h4>${e.title}</h4>
+          <p>${e.desc}</p>
+        </div>
+      `).join("");
+
+      renderTimeline();
+
+      el("eduList").innerHTML = t.eduItems.map(ed => `
+        <div class="edu-item">
+          <div class="edu-deg">${ed.deg}</div>
+          <div class="edu-school">${ed.school}</div>
+          <div class="edu-time">${ed.time}</div>
+        </div>
+      `).join("");
+
+      el("langList").innerHTML = t.langItems.map(lg => `
+        <button class="lang-card ${lg.code === currentLang ? 'active-lang' : ''}" onclick="setLang('${lg.code}')">
+          <div>
+            <div class="lang-name">${lg.name}</div>
+            <div class="lang-note">${lg.note}</div>
+          </div>
+          <span class="lang-badge">${lg.level}</span>
+        </button>
+      `).join("");
+
+      el("skillsList").innerHTML = t.skillsList.map(s => `<span class="skill-tag">${s}</span>`).join("");
+    }
+
+    function setLang(lang) {
+      if (!DATA[lang]) return;
+      currentLang = lang;
+      renderAll();
+    }
+
+    function copyText(text) {
+      const showToast = () => {
+        const toast = el("toast");
+        toast.textContent = DATA[currentLang].copied + " " + text;
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 2000);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(showToast).catch(() => fallbackCopy(text, showToast));
+      } else {
+        fallbackCopy(text, showToast);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); cb(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => setLang(btn.dataset.lang));
+    });
+    document.querySelectorAll(".track-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        currentTrack = tab.dataset.track;
+        document.querySelectorAll(".track-tab").forEach(x => x.classList.toggle("active", x === tab));
+        renderTrack();
+      });
+    });
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll(".filter-btn").forEach(x => x.classList.toggle("active", x === btn));
+        renderTimeline();
+      });
+    });
+
+    renderAll();
+  </script>
+</body>
+</html>
